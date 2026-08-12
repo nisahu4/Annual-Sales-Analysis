@@ -4,12 +4,6 @@ An end-to-end data analysis and interactive dashboard project built in Microsoft
 
 ---
 
-## 📊 Executive Dashboard Preview
-
-![Annual Report 2022 Dashboard](Dashboards/Dashboard_Screenshot.png)
-
----
-
 ## 📌 Project Overview
 
 The **Annual Sales Analysis** project evaluates over 31,000 transaction records to analyze performance, understand purchasing behaviors, and uncover actionable insights to drive revenue growth in subsequent operational years.
@@ -38,18 +32,17 @@ The **Annual Sales Analysis** project evaluates over 31,000 transaction records 
 
 ## 📊 Key Findings & Insights
 
-* **Target Demographics:** Women drive **~64%** of total purchases compared to men (**36%**).
-* **Age Group Distribution:** The **Adult age group (30–49 years)** contributes maximum revenue (**34.59%** from women and **15.47%** from men).
-* **Geographic Breakdown:** **Maharashtra (2.99M)**, **Karnataka (2.65M)**, and **Uttar Pradesh (2.10M)** represent the top 3 state contributors.
-* **Top Channels:** **Amazon (35%)**, **Myntra (23%)**, and **Flipkart (22%)** channels account for **80%** of total revenue.
-* **Order Fulfillment:** **92%** of orders were successfully delivered.
+* **Target Demographics:** Women drive **~65%** of total purchases compared to men.
+* **Age Group Distribution:** The **Adult age group (30–49 years)** contributes maximum revenue (**~50%** of overall sales).
+* **Geographic Breakdown:** **Maharashtra, Karnataka, and Uttar Pradesh** represent the top 3 state contributors, together generating **~35%** of total sales.
+* **Top Channels:** **Amazon, Flipkart, and Myntra** channels account for maximum contribution (**~80%**).
 
 ---
 
 ## 💡 Strategic Recommendations
 
 * **Primary Customer Persona:** Target **women** customers of age group **30–49 years** living in **Maharashtra, Karnataka, and Uttar Pradesh**.
-* **Channel Strategy:** Allocate marketing budgets, ads, offers, and coupons across **Amazon, Myntra, and Flipkart**.
+* **Channel Strategy:** Allocate marketing budgets, ads, offers, and coupons across **Amazon, Flipkart, and Myntra**.
 * **Promotional Execution:** Implement personalized offers and seasonal campaigns focusing on high-performing product categories.
 
 ---
@@ -68,8 +61,7 @@ The **Annual Sales Analysis** project evaluates over 31,000 transaction records 
 ├── Data/
 │   └── Raw_Sales_Data.xlsx            # Original dataset
 ├── Dashboards/
-│   ├── Annual_Sales_Analysis.xlsx     # Excel File with interactive dashboard
-│   └── Dashboard_Screenshot.png       # Preview image of the dashboard
+│   └── Annual_Sales_Analysis.xlsx     # Excel File with interactive dashboard
 ├── Reports/
 │   └── Annual_Sales_Analysis_Report.pdf # Final PDF report for presentation
 └── README.md                          # Documentation
